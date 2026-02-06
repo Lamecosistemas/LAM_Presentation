@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAM_Presentación</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="intro-screen" id="introScreen">
+        <video id="introVideo" autoplay muted playsinline preload="auto" disablePictureInPicture>
+            <source src="LAM INTRO 4.mp4" type="video/mp4">
+            Your browser does not support the video element.
+        </video>
+        <div class="intro-content">
+            <button class="intro-button hidden" id="startBtn" onclick="startPresentation()">
+                <span>Comenzar Presentación</span>
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+    
+
+    
+    <!-- Main content (hidden initially) -->
+    <div class="main-content" id="mainContent" style="display: none;">
+        <!-- Home button -->
+        <button class="home-button" onclick="goToIntro()" title="Back to Start">
+            <i class="fas fa-home"></i>
+        </button>
+
+        <!-- Sidebar with timeline -->
+        <div class="timeline-sidebar">
+            <div class="timeline-header">
+                <img id="sidebarLogo" src="Logos/LOGO BLANCO SIN FONDO.png" alt="Logo" class="ec-plus-logo" title="Inicio">
+            </div>
+
+            <div class="timeline">
+                <!-- BEP Checker -->
+                <div class="timeline-item" data-slide="bep-checker">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">Nuestro Enfoque</div>
+                        <div class="timeline-subtitle">Los dolores que conocemos</div>
+                    </div>
+                </div>
+                <!-- Web Platform -->
+                <div class="timeline-item" data-slide="bep-web">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">Metodología</div>
+                        <div class="timeline-subtitle">Como trabajamos</div>
+                    </div>
+                </div>
+                <!-- Architectural Finishes -->
+                <div class="timeline-item" data-slide="arch-finishes">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">Estructuracion preliminar</div>
+                        <div class="timeline-subtitle">Diagnóstico de viabilidad inmobiliaria</div>
+                    </div>
+                </div> 
+                <!-- Voids -->
+                <div class="timeline-item" data-slide="voids">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">Estructuracion avanzada</div>
+                        <div class="timeline-subtitle">Profundizacion en mercado tiempos y costos</div>
+                    </div>
+                </div>
+      
+                <!-- Database Integration -->
+                <div class="timeline-item" data-slide="excel-integration">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">Diseño arquitectónico y licenciamiento</div>
+                        <div class="timeline-subtitle">rentabilidad desde el diseño y gestion del tramite</div>
+                    </div>
+                </div>
+
+                <!-- Thank You -->
+                <div class="timeline-item" data-slide="closing">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">Porque LAM?</div>
+                        <div class="timeline-subtitle">Lo que nos hace diferentes</div>
+                    </div>
+                </div>
+
+                <!-- Casos de éxito -->
+                <div class="timeline-item" data-slide="sheet-checker">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">Casos de éxito</div>
+                        <div class="timeline-subtitle">Nuestra experiencia</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dynamic content area -->
+        <div class="preview-area">
+            <div class="slide-content" id="slideContent">
+                <!-- Content will be loaded dynamically here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
